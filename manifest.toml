@@ -1,0 +1,7 @@
+name = "brave_search"
+version = "1.0.0"
+description = "Web search via the Brave Search API"
+author = "Fawx Team"
+api_version = "host_api_v1"
+capabilities = ["network"]
+entry_point = "run"
